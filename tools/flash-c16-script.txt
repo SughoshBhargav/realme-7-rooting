@@ -1,0 +1,4 @@
+printgpt
+w lk,lk2,tee1,tee2,gz1,gz2,scp1,scp2,sspm_1,sspm_2,spmfw,md1img,audio_dsp,cam_vpu1,cam_vpu2,cam_vpu3,dtbo,boot,recovery,logo,vbmeta,vbmeta_system,vbmeta_vendor,opporeserve2,cdt_engineering,cache,super lk.img,lk.img,tee.img,tee.img,gz.img,gz.img,scp.img,scp.img,sspm.img,sspm.img,spmfw.img,md1img.img,audio_dsp.img,cam_vpu1.img,cam_vpu2.img,cam_vpu3.img,dtbo.img,boot.img,recovery.img,logo.bin,../vbmeta_c16_flags3.img,vbmeta_system.img,vbmeta_vendor.img,opporeserve2.img,cdt_engineering.img,cache.img,super.img
+e userdata,metadata
+reset

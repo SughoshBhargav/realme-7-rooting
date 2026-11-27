@@ -1,0 +1,14 @@
+# Large / third-party / device-unique data: never commit
+downloads/
+backups/
+tools/mtkclient/
+tools/mtkclient-venv/
+
+# Device identifiers written by mtkclient
+hwparam.json
+.state
+
+*.img
+*.bin
+*.zip
+*.apk

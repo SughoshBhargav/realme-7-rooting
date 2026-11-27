@@ -1,0 +1,2 @@
+printgpt
+r nvram,nvdata,nvcfg,persist,proinfo,protect1,protect2,seccfg,md_udc,otp,lk,lk2,boot,recovery,vbmeta,vbmeta_system,vbmeta_vendor,dtbo,frp,para,misc,oppo_custom,opporeserve1,opporeserve2,opporeserve3,my_custom nvram.bin,nvdata.bin,nvcfg.bin,persist.bin,proinfo.bin,protect1.bin,protect2.bin,seccfg.bin,md_udc.bin,otp.bin,lk.bin,lk2.bin,boot.bin,recovery.bin,vbmeta.bin,vbmeta_system.bin,vbmeta_vendor.bin,dtbo.bin,frp.bin,para.bin,misc.bin,oppo_custom.bin,opporeserve1.bin,opporeserve2.bin,opporeserve3.bin,my_custom.bin
